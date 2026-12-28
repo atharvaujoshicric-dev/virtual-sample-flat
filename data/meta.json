@@ -1,0 +1,940 @@
+{
+ "title": "3 BHK Residence",
+ "eye": 1.6,
+ "doors": [
+  {
+   "id": "D_MBR",
+   "node": "DOOR_D_MBR",
+   "hinge": [
+    3.3928,
+    4.3713
+   ],
+   "closed": 1.5708,
+   "open": 3.05433,
+   "box": [
+    3.3728,
+    4.3333,
+    3.5976,
+    5.2299
+   ]
+  },
+  {
+   "id": "D_BR1",
+   "node": "DOOR_D_BR1",
+   "hinge": [
+    3.6948,
+    5.3593
+   ],
+   "closed": 0.0,
+   "open": 1.48353,
+   "box": [
+    3.6568,
+    5.2529,
+    4.5562,
+    5.3793
+   ]
+  },
+  {
+   "id": "D_BR3",
+   "node": "DOOR_D_BR3",
+   "hinge": [
+    10.3114,
+    2.8886
+   ],
+   "closed": 1.5708,
+   "open": 0.08727,
+   "box": [
+    10.1775,
+    2.8506,
+    10.3314,
+    3.7471
+   ]
+  },
+  {
+   "id": "D_TLTM",
+   "node": "DOOR_D_TLTM",
+   "hinge": [
+    2.459,
+    4.1924
+   ],
+   "closed": 3.14159,
+   "open": 4.62512,
+   "box": [
+    1.7396,
+    4.1724,
+    2.497,
+    4.3218
+   ]
+  },
+  {
+   "id": "D_TLTC",
+   "node": "DOOR_D_TLTC",
+   "hinge": [
+    5.0863,
+    4.1924
+   ],
+   "closed": 3.14159,
+   "open": 4.62512,
+   "box": [
+    4.3669,
+    4.1724,
+    5.1243,
+    4.3218
+   ]
+  },
+  {
+   "id": "D_TLT3",
+   "node": "DOOR_D_TLT3",
+   "hinge": [
+    12.051,
+    3.7781
+   ],
+   "closed": -1.5708,
+   "open": -0.08727,
+   "box": [
+    11.929,
+    3.069,
+    12.071,
+    3.8161
+   ]
+  }
+ ],
+ "tods": [
+  "morning",
+  "afternoon",
+  "night"
+ ],
+ "tod": "afternoon",
+ "finishes": [
+  "classic",
+  "light",
+  "dark"
+ ],
+ "sets": [
+  "morning",
+  "afternoon",
+  "night",
+  "afternoon-light",
+  "afternoon-dark",
+  "afternoon-empty"
+ ],
+ "plan": {
+  "src": "floorplan.webp",
+  "w": 1152,
+  "h": 883,
+  "sx": 84.5,
+  "sy": 87.0,
+  "ox": 3.0,
+  "oy": 882.0
+ },
+ "start": "LIV",
+ "startYaw": -15,
+ "menu": [
+  "LIV",
+  "DIN",
+  "BAL",
+  "KIT",
+  "ENT",
+  "PAS",
+  "MBR",
+  "TLTM",
+  "BALM",
+  "BR1",
+  "TLTC",
+  "BR3",
+  "TLT3"
+ ],
+ "tour": [
+  "ENT",
+  "DIN",
+  "LIV",
+  "BAL",
+  "KIT",
+  "PAS",
+  "MBR",
+  "BALM",
+  "TLTM",
+  "BR1",
+  "BR3",
+  "TLT3"
+ ],
+ "panos": {
+  "LIV": {
+   "p": [
+    7.55,
+    5.75,
+    1.55
+   ],
+   "label": "Living Room",
+   "links": [
+    "DIN",
+    "BAL"
+   ],
+   "room": "LIV",
+   "hero": 15
+  },
+  "DIN": {
+   "p": [
+    7.75,
+    3.95,
+    1.55
+   ],
+   "label": "Dining",
+   "links": [
+    "LIV",
+    "KIT",
+    "ENT",
+    "PAS",
+    "BR3"
+   ],
+   "room": "DIN",
+   "hero": -95
+  },
+  "BAL": {
+   "p": [
+    9.7,
+    8.95,
+    1.55
+   ],
+   "label": "Living Balcony",
+   "links": [
+    "LIV"
+   ],
+   "room": "BAL",
+   "hero": 50
+  },
+  "ENT": {
+   "p": [
+    9.5,
+    2.1,
+    1.55
+   ],
+   "label": "Entrance Lobby",
+   "links": [
+    "DIN"
+   ],
+   "room": "ENT",
+   "hero": -15
+  },
+  "KIT": {
+   "p": [
+    7.3,
+    1.35,
+    1.55
+   ],
+   "label": "Kitchen",
+   "links": [
+    "DIN"
+   ],
+   "room": "KIT",
+   "hero": -75
+  },
+  "PAS": {
+   "p": [
+    4.45,
+    4.8,
+    1.55
+   ],
+   "label": "Passage",
+   "links": [
+    "DIN",
+    "MBR",
+    "BR1",
+    "TLTC"
+   ],
+   "room": "PAS",
+   "hero": 85
+  },
+  "MBR": {
+   "p": [
+    2.55,
+    5.0,
+    1.55
+   ],
+   "label": "Master Bedroom",
+   "links": [
+    "PAS",
+    "TLTM",
+    "BALM"
+   ],
+   "room": "MBR",
+   "hero": 0
+  },
+  "TLTM": {
+   "p": [
+    1.95,
+    3.6,
+    1.45
+   ],
+   "label": "Master Toilet",
+   "links": [
+    "MBR"
+   ],
+   "room": "TLTM",
+   "hero": 125
+  },
+  "BALM": {
+   "p": [
+    1.6,
+    8.95,
+    1.55
+   ],
+   "label": "Master Balcony",
+   "links": [
+    "MBR"
+   ],
+   "room": "BALM",
+   "hero": 40
+  },
+  "BR1": {
+   "p": [
+    4.35,
+    6.55,
+    1.55
+   ],
+   "label": "Bedroom 2",
+   "links": [
+    "PAS"
+   ],
+   "room": "BR1",
+   "hero": 0
+  },
+  "TLTC": {
+   "p": [
+    4.25,
+    3.6,
+    1.45
+   ],
+   "label": "Common Toilet",
+   "links": [
+    "PAS"
+   ],
+   "room": "TLTC",
+   "hero": 130
+  },
+  "BR3": {
+   "p": [
+    11.0,
+    4.75,
+    1.55
+   ],
+   "label": "Bedroom 3",
+   "links": [
+    "DIN",
+    "TLT3"
+   ],
+   "room": "BR3",
+   "hero": 0
+  },
+  "TLT3": {
+   "p": [
+    12.55,
+    2.75,
+    1.45
+   ],
+   "label": "Bedroom 3 Toilet",
+   "links": [
+    "BR3"
+   ],
+   "room": "TLT3",
+   "hero": 50
+  }
+ },
+ "rooms": [
+  {
+   "id": "LIV",
+   "label": "Living Room",
+   "rects": [
+    [
+     6.8994,
+     4.9655,
+     10.1775,
+     8.0
+    ]
+   ],
+   "ceil": 2.85,
+   "floor": "marble",
+   "printed": [
+    3.2,
+    5.18
+   ],
+   "views": [
+    {
+     "eye": [
+      9950,
+      4550
+     ],
+     "az": -39.1
+    },
+    {
+     "eye": [
+      7550,
+      5750
+     ],
+     "az": 353.7
+    }
+   ]
+  },
+  {
+   "id": "DIN",
+   "label": "Dining",
+   "rects": [
+    [
+     5.3136,
+     2.8161,
+     10.1775,
+     4.9655
+    ],
+    [
+     5.3136,
+     4.9655,
+     6.8994,
+     5.2529
+    ]
+   ],
+   "ceil": 2.85,
+   "floor": "marble",
+   "printed": [
+    1.52,
+    2.44
+   ],
+   "views": [
+    {
+     "eye": [
+      9400,
+      5100
+     ],
+     "az": -114.1
+    },
+    {
+     "eye": [
+      7750,
+      3950
+     ],
+     "az": 173.7
+    }
+   ]
+  },
+  {
+   "id": "PAS",
+   "label": "Passage",
+   "rects": [
+    [
+     3.5976,
+     4.3218,
+     5.3136,
+     5.2529
+    ]
+   ],
+   "ceil": 2.85,
+   "floor": "marble",
+   "printed": null,
+   "views": [
+    {
+     "eye": [
+      4450,
+      4800
+     ],
+     "az": 284.4
+    }
+   ]
+  },
+  {
+   "id": "ENT",
+   "label": "Entrance Lobby",
+   "rects": [
+    [
+     8.7811,
+     1.3448,
+     10.1893,
+     2.8161
+    ],
+    [
+     10.1893,
+     1.5057,
+     10.3314,
+     2.5057
+    ]
+   ],
+   "ceil": 2.7,
+   "floor": "marble",
+   "printed": [
+    1.37,
+    1.65
+   ],
+   "views": [
+    {
+     "eye": [
+      8300,
+      4400
+     ],
+     "az": 155.9
+    },
+    {
+     "eye": [
+      9500,
+      2100
+     ],
+     "az": 136.6
+    }
+   ]
+  },
+  {
+   "id": "KIT",
+   "label": "Kitchen",
+   "rects": [
+    [
+     4.7101,
+     0.1379,
+     8.6272,
+     2.6782
+    ],
+    [
+     7.3846,
+     2.6782,
+     8.6272,
+     2.8161
+    ]
+   ],
+   "ceil": 2.75,
+   "floor": "kitchen",
+   "printed": [
+    3.81,
+    2.59
+   ],
+   "views": [
+    {
+     "eye": [
+      8300,
+      2450
+     ],
+     "az": -119.3
+    },
+    {
+     "eye": [
+      7300,
+      1350
+     ],
+     "az": 189.8
+    }
+   ]
+  },
+  {
+   "id": "MBR",
+   "label": "Master Bedroom",
+   "rects": [
+    [
+     0.1538,
+     4.3218,
+     3.3728,
+     8.2759
+    ],
+    [
+     3.3728,
+     4.3333,
+     3.5976,
+     5.2299
+    ]
+   ],
+   "ceil": 2.85,
+   "floor": "wood",
+   "printed": [
+    3.2,
+    3.96
+   ],
+   "views": [
+    {
+     "eye": [
+      3150,
+      4550
+     ],
+     "az": -42.8
+    },
+    {
+     "eye": [
+      2550,
+      5000
+     ],
+     "az": 276.0
+    }
+   ]
+  },
+  {
+   "id": "BR1",
+   "label": "Bedroom 2",
+   "rects": [
+    [
+     3.5976,
+     5.3793,
+     6.6509,
+     9.0575
+    ],
+    [
+     3.6568,
+     5.2529,
+     4.5562,
+     5.3793
+    ]
+   ],
+   "ceil": 2.85,
+   "floor": "wood",
+   "printed": [
+    3.05,
+    3.66
+   ],
+   "views": [
+    {
+     "eye": [
+      3850,
+      5650
+     ],
+     "az": 42.8
+    },
+    {
+     "eye": [
+      4350,
+      6550
+     ],
+     "az": 356.7
+    }
+   ]
+  },
+  {
+   "id": "BR3",
+   "label": "Bedroom 3",
+   "rects": [
+    [
+     10.3314,
+     4.046,
+     13.3846,
+     8.0
+    ],
+    [
+     10.3314,
+     2.8161,
+     11.929,
+     4.046
+    ],
+    [
+     10.1775,
+     2.8506,
+     10.3314,
+     3.7471
+    ]
+   ],
+   "ceil": 2.85,
+   "floor": "wood",
+   "printed": [
+    3.05,
+    3.96
+   ],
+   "views": [
+    {
+     "eye": [
+      10550,
+      4300
+     ],
+     "az": 38.3
+    },
+    {
+     "eye": [
+      11000,
+      4750
+     ],
+     "az": 76.2
+    }
+   ]
+  },
+  {
+   "id": "TLTM",
+   "label": "Master Toilet",
+   "rects": [
+    [
+     0.1538,
+     2.8161,
+     2.6627,
+     4.1724
+    ],
+    [
+     1.7396,
+     4.1724,
+     2.497,
+     4.3218
+    ]
+   ],
+   "ceil": 2.45,
+   "floor": "bath",
+   "printed": [
+    2.44,
+    1.37
+   ],
+   "views": [
+    {
+     "eye": [
+      2200,
+      3850
+     ],
+     "az": -116.6
+    },
+    {
+     "eye": [
+      1950,
+      3600
+     ],
+     "az": 203.2
+    }
+   ]
+  },
+  {
+   "id": "TLTC",
+   "label": "Common Toilet",
+   "rects": [
+    [
+     2.8166,
+     2.8161,
+     5.1598,
+     4.1724
+    ],
+    [
+     4.3669,
+     4.1724,
+     5.1243,
+     4.3218
+    ]
+   ],
+   "ceil": 2.45,
+   "floor": "bath",
+   "printed": [
+    2.29,
+    1.37
+   ],
+   "views": [
+    {
+     "eye": [
+      4750,
+      3850
+     ],
+     "az": -115.9
+    },
+    {
+     "eye": [
+      4250,
+      3600
+     ],
+     "az": 189.5
+    }
+   ]
+  },
+  {
+   "id": "TLT3",
+   "label": "Bedroom 3 Toilet",
+   "rects": [
+    [
+     12.071,
+     1.4828,
+     13.3846,
+     3.8966
+    ],
+    [
+     11.929,
+     3.069,
+     12.071,
+     3.8161
+    ]
+   ],
+   "ceil": 2.45,
+   "floor": "bath",
+   "printed": [
+    1.37,
+    2.44
+   ],
+   "views": [
+    {
+     "eye": [
+      12550,
+      3450
+     ],
+     "az": 160.6
+    },
+    {
+     "eye": [
+      12550,
+      2750
+     ],
+     "az": 142.2
+    }
+   ]
+  },
+  {
+   "id": "BALM",
+   "label": "Master Balcony",
+   "rects": [
+    [
+     0.1538,
+     8.4368,
+     3.432,
+     9.4828
+    ],
+    [
+     0.6864,
+     8.2759,
+     2.8994,
+     8.4368
+    ]
+   ],
+   "ceil": 2.95,
+   "floor": "deck",
+   "printed": [
+    3.2,
+    0.93
+   ],
+   "views": [
+    {
+     "eye": [
+      1150,
+      8620
+     ],
+     "az": 70.1
+    },
+    {
+     "eye": [
+      1600,
+      8950
+     ],
+     "az": 346.5
+    }
+   ]
+  },
+  {
+   "id": "BAL",
+   "label": "Living Balcony",
+   "rects": [
+    [
+     6.8047,
+     8.1494,
+     13.4675,
+     10.092
+    ],
+    [
+     7.2426,
+     8.0,
+     9.7515,
+     8.1494
+    ],
+    [
+     10.7929,
+     8.0,
+     13.0059,
+     8.1494
+    ]
+   ],
+   "ceil": 2.95,
+   "floor": "deck",
+   "printed": [
+    6.38,
+    1.53
+   ],
+   "views": [
+    {
+     "eye": [
+      9700,
+      8950
+     ],
+     "az": 33.900000000000006
+    }
+   ]
+  }
+ ],
+ "hotspots": [
+  {
+   "title": "Living Room",
+   "text": "3.20 m \u00d7 5.18 m with a 2.85 m ceiling and a floating cove ceiling with warm LED. Full-height sliding door to the balcony; book-matched marble TV wall with walnut fluting.",
+   "p": [
+    6.95,
+    6.6,
+    1.95
+   ]
+  },
+  {
+   "title": "Polished Marble Flooring",
+   "text": "1200 \u00d7 1200 mm polished light marble in the living, dining, passage and lobby.",
+   "p": [
+    8.6,
+    4.4,
+    0.02
+   ]
+  },
+  {
+   "title": "Living Balcony",
+   "text": "6.38 m \u00d7 1.53 m deck with a frameless glass balustrade (1.1 m) and teak-tone decking.",
+   "p": [
+    9.6,
+    9.4,
+    1.2
+   ]
+  },
+  {
+   "title": "Dining",
+   "text": "Six-seater dining zone beside the kitchen, under a linear brass pendant.",
+   "p": [
+    6.25,
+    3.9,
+    1.95
+   ]
+  },
+  {
+   "title": "Kitchen",
+   "text": "3.81 m \u00d7 2.59 m L-shaped modular kitchen: quartz counters, hob with chimney, built-in oven, tall fridge unit and utility washer space.",
+   "p": [
+    6.0,
+    0.35,
+    1.3
+   ]
+  },
+  {
+   "title": "Entrance Lobby",
+   "text": "1.37 m \u00d7 1.65 m foyer with a walnut main door, shoe cabinet and full-length mirror.",
+   "p": [
+    10.1,
+    2.0,
+    1.5
+   ]
+  },
+  {
+   "title": "Master Bedroom",
+   "text": "3.20 m \u00d7 3.96 m with engineered oak flooring, an upholstered headboard wall, study desk, wardrobe and access to the master balcony.",
+   "p": [
+    1.6,
+    7.6,
+    1.9
+   ]
+  },
+  {
+   "title": "Master Toilet",
+   "text": "2.44 m \u00d7 1.37 m with stone-clad walls, walk-in shower and wall-hung WC.",
+   "p": [
+    1.6,
+    3.4,
+    1.9
+   ]
+  },
+  {
+   "title": "Bedroom 2",
+   "text": "3.05 m \u00d7 3.66 m with oak flooring, wardrobe, study desk and a corner window.",
+   "p": [
+    5.3,
+    8.4,
+    1.9
+   ]
+  },
+  {
+   "title": "Bedroom 3",
+   "text": "3.05 m \u00d7 3.96 m with an attached toilet and a full-height sliding door to the living balcony.",
+   "p": [
+    12.8,
+    6.0,
+    1.9
+   ]
+  }
+ ]
+}

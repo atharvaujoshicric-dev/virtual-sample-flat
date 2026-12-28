@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>3 BHK Residence — Virtual Sample Flat</title>
+<meta name="description" content="Virtual sample flat: Cycles-rendered 360° panoramas and a free-walk 3D model with baked lighting, built from the architectural floor plan.">
+  <script type="module" crossorigin src="/virtual-sample-flat/assets/index-D22Y8bvg.js"></script>
+  <link rel="stylesheet" crossorigin href="/virtual-sample-flat/assets/index-bQmYNCUr.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="fade"></div>
+
+<div id="loader">
+  <h1>3 BHK Residence</h1>
+  <p>Virtual Sample Flat</p>
+  <div id="barw"><div id="bar"></div></div>
+  <div id="loadmsg">Loading</div>
+</div>
+
+<div class="panel" id="top"><b>3 BHK Residence</b><span id="subtitle">360° photoreal tour</span></div>
+<div class="panel" id="menu"><div id="rooms"></div></div>
+
+<div class="panel" id="ctl">
+  <button id="mbtn">Rooms</button>
+  <span id="views">
+    <button data-v="pano" class="on" title="Photoreal 360° panoramas rendered in Blender Cycles">360° Photo</button>
+    <button data-v="walk" title="Walk freely through the 3D model (baked lighting)">Walk</button>
+    <button data-v="doll" title="Dollhouse cut-away of the whole flat">Dollhouse</button>
+    <button data-v="tour" title="Automatic guided tour">Tour</button>
+  </span><span class="sep"></span>
+  <span id="tod" title="Time of day: each is a separate Cycles render and light bake">
+    <button data-t="morning">Morning</button><button data-t="afternoon" class="on">Afternoon</button><button data-t="night">Night</button>
+  </span><span class="sep"></span>
+  <button id="designbtn" title="Finishes, furniture and display quality">Design</button><button id="measure" title="Tape measure: click two points">Measure</button><span class="sep"></span>
+  <button id="plan" title="Show or hide the floor plan">Plan</button><button id="cap" title="Save the current view as PNG">Capture</button><button id="share" title="Copy a link to this exact view">Share</button><button id="gyro" title="Look around by moving your phone">Gyro</button><button id="fs">Fullscreen</button>
+</div>
+
+<div class="panel" id="design">
+  <h5>Finish</h5>
+  <div id="finish" class="opts">
+    <button data-f="classic"><i style="background:linear-gradient(135deg,#6b4a32 50%,#e9e1d4 50%)"></i>Classic Walnut<small>walnut veneer · cream marble</small></button>
+    <button data-f="light"><i style="background:linear-gradient(135deg,#d8c4a4 50%,#f3f1ec 50%)"></i>Light Oak<small>bleached oak · linen white</small></button>
+    <button data-f="dark"><i style="background:linear-gradient(135deg,#3a2a20 50%,#8f8a84 50%)"></i>Dark Contemporary<small>dark walnut · grey stone · graphite</small></button>
+  </div>
+  <h5>Furniture</h5>
+  <div id="furn" class="opts row"><button data-u="1">Furnished</button><button data-u="0">Empty</button></div>
+  <button id="cmpbtn" class="wide" title="Before / after slider in the 360° photos">Compare with Classic</button>
+  <p class="note">Each option is a separate photoreal render. Finishes and the empty flat are shown in afternoon light.</p>
+  <h5>Display quality</h5>
+  <div id="quality" class="opts row"><button data-q="perf">Performance</button><button data-q="high" class="on">High</button><button data-q="ultra">Ultra</button></div>
+</div>
+<div id="cmpbar"><span id="cmpL"></span><i></i><span id="cmpR"></span></div>
+<svg id="msvg"><line id="mline"/><circle r="6"/><circle r="6"/></svg>
+<div class="panel" id="mlabel"></div>
+<div id="roomtags"></div>
+<div class="panel" id="sharebox"><input id="shareurl" readonly><button>Close</button></div>
+
+<div class="panel" id="help"></div>
+<div class="panel" id="doorhint"></div>
+<div id="walkmark"></div>
+<div id="toast"></div>
+<div id="hotspots"></div>
+<div id="panolinks"></div>
+<div class="panel" id="card"><h4></h4><p></p></div>
+
+<div class="panel" id="minimap">
+  <div id="mmwrap"><img id="mmimg" alt="Floor plan"><div id="mmdots"></div><div id="mmcone"></div></div>
+  <div id="mmlabel"></div>
+</div>
+
+<div id="joy"><div id="knob"></div></div>
+<div id="tourbar" class="panel"><span id="tourlabel">Guided tour</span><button id="tourstop">Stop</button></div>
+</body>
+</html>
