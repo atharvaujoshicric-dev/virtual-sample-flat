@@ -114,6 +114,7 @@
   "morning",
   "afternoon",
   "night",
+  "morning-light",
   "afternoon-light",
   "afternoon-dark",
   "afternoon-empty"

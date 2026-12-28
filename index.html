@@ -2,10 +2,17 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0f0e0d">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Sample Flat">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <title>3 BHK Residence — Virtual Sample Flat</title>
 <meta name="description" content="Virtual sample flat: Cycles-rendered 360° panoramas and a free-walk 3D model with baked lighting, built from the architectural floor plan.">
-  <script type="module" crossorigin src="/virtual-sample-flat/assets/index-prYvn6yq.js"></script>
+  <script type="module" crossorigin src="/virtual-sample-flat/assets/index-MfRSIP_F.js"></script>
   <link rel="stylesheet" crossorigin href="/virtual-sample-flat/assets/index-BNbryPQ7.css">
 </head>
 <body>
@@ -74,6 +81,7 @@
 <div class="panel" id="vrsetup" role="dialog" aria-modal="true" aria-labelledby="vrtitle">
   <h4 id="vrtitle">VR headset</h4>
   <p class="note">Set everything here first: inside the headset only the flat is shown. Put the phone in landscape, enter VR and slide it into the headset.</p>
+  <p class="note" id="vrios" hidden>iPhone: Safari cannot hide its toolbars for VR. For a true full-screen view use Share → Add to Home Screen and open the tour from the home-screen icon.</p>
   <p class="warn" id="vrorient" hidden>Turn the phone to landscape for VR.</p>
   <h5>Experience</h5>
   <div class="opts row"><button data-vr="mode=pano">360° Photo VR</button><button data-vr="mode=walk">3D Walk VR</button></div>
