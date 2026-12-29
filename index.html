@@ -12,8 +12,8 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <title>3 BHK Residence — Virtual Sample Flat</title>
 <meta name="description" content="Virtual sample flat: Cycles-rendered 360° panoramas and a free-walk 3D model with baked lighting, built from the architectural floor plan.">
-  <script type="module" crossorigin src="/virtual-sample-flat/assets/index-JWKpJR_S.js"></script>
-  <link rel="stylesheet" crossorigin href="/virtual-sample-flat/assets/index-BNbryPQ7.css">
+  <script type="module" crossorigin src="/virtual-sample-flat/assets/index-DQFdamwi.js"></script>
+  <link rel="stylesheet" crossorigin href="/virtual-sample-flat/assets/index-C_HUs8fq.css">
 </head>
 <body>
 <canvas id="c"></canvas>
@@ -27,22 +27,30 @@
 </div>
 
 <div class="panel" id="top"><b>3 BHK Residence</b><span id="subtitle">360° photoreal tour</span></div>
-<div class="panel" id="menu"><div id="rooms"></div></div>
+<div class="panel sheet" id="menu" aria-label="Rooms"><h5>Rooms</h5><div id="rooms"></div></div>
 
-<div class="panel" id="ctl">
-  <button id="mbtn">Rooms</button>
-  <span id="views">
-    <button data-v="pano" class="on" title="Photoreal 360° panoramas rendered in Blender Cycles">360° Photo</button>
-    <button data-v="walk" title="Walk freely through the 3D model (baked lighting)">Walk</button>
-    <button data-v="doll" title="Dollhouse cut-away of the whole flat">Dollhouse</button>
-    <button data-v="tour" title="Automatic guided tour">Tour</button>
-  </span><span class="sep"></span>
-  <span id="tod" title="Time of day: each is a separate Cycles render and light bake">
-    <button data-t="morning">Morning</button><button data-t="afternoon" class="on">Afternoon</button><button data-t="night">Night</button>
-  </span><span class="sep"></span>
-  <button id="designbtn" title="Finishes, furniture and display quality" aria-haspopup="dialog">Design</button><button id="measure" title="Tape measure: click two points" aria-pressed="false">Measure</button><button id="labels" title="Show or hide room names and dimensions in the dollhouse" aria-pressed="true" hidden>Hide Labels</button><span class="sep"></span>
-  <button id="plan" title="Show or hide the floor plan">Plan</button><button id="cap" title="Save the current view as PNG">Capture</button><button id="share" title="Copy a link to this exact view">Share</button><button id="gyro" title="Look around by moving your phone" aria-pressed="false">Gyro</button><button id="vrbtn" title="Phone VR headset mode (side-by-side)" aria-haspopup="dialog">VR</button><button id="fs">Fullscreen</button>
+<nav class="panel" id="ctl" aria-label="Tour controls">
+  <button id="mbtn" data-i="rooms" aria-haspopup="true" aria-controls="menu">Rooms</button>
+  <span class="seg" id="views" role="group" aria-label="View">
+    <button data-v="pano" data-i="pano" class="on" title="Photoreal 360° panoramas rendered in Blender Cycles">360° Photo</button><button data-v="walk" data-i="walk" title="Walk freely through the 3D model (baked lighting)">Walk</button><button data-v="doll" data-i="doll" title="Dollhouse cut-away of the whole flat">Dollhouse</button><button data-v="tour" data-i="tour" title="Automatic guided tour">Tour</button>
+  </span>
+  <span class="seg" id="tod" role="group" aria-label="Time of day" title="Time of day: each is a separate Cycles render and light bake">
+    <button data-t="morning" data-i="morning">Morning</button><button data-t="afternoon" data-i="afternoon" class="on">Afternoon</button><button data-t="night" data-i="night">Night</button>
+  </span>
+  <span class="seg" id="tools" role="group" aria-label="Tools">
+    <button id="designbtn" data-i="design" title="Finishes, furniture and display quality" aria-haspopup="dialog">Design</button><button id="measure" data-i="measure" title="Tape measure: click two points" aria-pressed="false">Measure</button><button id="labels" data-i="labels" title="Show or hide room names and dimensions in the dollhouse" aria-pressed="true" hidden>Hide Labels</button><button id="plan" data-i="plan" title="Show or hide the floor plan">Plan</button>
+  </span>
+  <span class="seg" id="xr" role="group" aria-label="Display">
+    <button id="vrbtn" data-i="vr" title="Phone VR headset mode (side-by-side)" aria-haspopup="dialog">VR</button><button id="fs" data-i="fs" title="Full screen">Fullscreen</button><button id="morebtn" data-i="more" aria-haspopup="true" aria-controls="more" title="More: capture, share, motion look">More</button>
+  </span>
+  <button id="hideui" data-i="hide" title="Hide the controls for a clean full-screen view (H)">Hide</button>
+</nav>
+<div class="panel sheet" id="more" aria-label="More">
+  <button id="cap" data-i="cap" title="Save the current view as PNG">Capture view</button>
+  <button id="share" data-i="share" title="Copy a link to this exact view">Share link</button>
+  <button id="gyro" data-i="gyro" title="Look around by moving your phone" aria-pressed="false">Motion look</button>
 </div>
+<button id="showui" title="Show controls (H)" aria-label="Show controls"></button>
 
 <div class="panel" id="design">
   <h5>Finish</h5>
