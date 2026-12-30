@@ -1,0 +1,139 @@
+{
+ "set": "night",
+ "enc": {
+  "k": 512.0,
+  "xmax": 64.0
+ },
+ "lut": "lut.png",
+ "lutN": 33,
+ "chunks": {
+  "ROOM_KIT": {
+   "room": "KIT",
+   "chunk": "ROOM_KIT",
+   "nodes": [
+    {
+     "name": "LM_KIT__Sill_Marble",
+     "kind": "LM",
+     "mat": "Sill_Marble",
+     "group": ""
+    },
+    {
+     "name": "LM_KIT__Facade_Paint",
+     "kind": "LM",
+     "mat": "Facade_Paint",
+     "group": ""
+    },
+    {
+     "name": "LM_KIT__Wall_Cap",
+     "kind": "LM",
+     "mat": "Wall_Cap",
+     "group": ""
+    },
+    {
+     "name": "LM_KIT__Wall_Paint_Warm",
+     "kind": "LM",
+     "mat": "Wall_Paint_Warm",
+     "group": ""
+    },
+    {
+     "name": "LM_KIT__Reveal_Paint",
+     "kind": "LM",
+     "mat": "Reveal_Paint",
+     "group": ""
+    },
+    {
+     "name": "LM_KIT__Skirting",
+     "kind": "LM",
+     "mat": "Skirting",
+     "group": ""
+    },
+    {
+     "name": "LM_KIT__Floor_Kitchen",
+     "kind": "LM",
+     "mat": "Floor_Kitchen",
+     "group": ""
+    },
+    {
+     "name": "CEIL_KIT",
+     "kind": "CEIL",
+     "mat": "",
+     "group": ""
+    },
+    {
+     "name": "LM_KIT__Alu_Bronze",
+     "kind": "LM",
+     "mat": "Alu_Bronze",
+     "group": ""
+    },
+    {
+     "name": "LM_KIT__Walnut_Veneer",
+     "kind": "LM",
+     "mat": "Walnut_Veneer",
+     "group": ""
+    },
+    {
+     "name": "LM_KIT__Black_Metal",
+     "kind": "LM",
+     "mat": "Black_Metal",
+     "group": ""
+    },
+    {
+     "name": "LM_KIT__Quartz_Counter",
+     "kind": "LM",
+     "mat": "Quartz_Counter",
+     "group": ""
+    },
+    {
+     "name": "LM_KIT__Backsplash_Marble",
+     "kind": "LM",
+     "mat": "Backsplash_Marble",
+     "group": ""
+    },
+    {
+     "name": "LM_KIT__Cabinet_Light_Matt",
+     "kind": "LM",
+     "mat": "Cabinet_Light_Matt",
+     "group": ""
+    },
+    {
+     "name": "LM_KIT__LED_Warm",
+     "kind": "LM",
+     "mat": "LED_Warm",
+     "group": ""
+    },
+    {
+     "name": "LM_KIT__Gunmetal",
+     "kind": "LM",
+     "mat": "Gunmetal",
+     "group": ""
+    },
+    {
+     "name": "LM_KIT__Hob_Glass",
+     "kind": "LM",
+     "mat": "Hob_Glass",
+     "group": ""
+    },
+    {
+     "name": "LM_KIT__Hob_Print",
+     "kind": "LM",
+     "mat": "Hob_Print",
+     "group": ""
+    },
+    {
+     "name": "LM_KIT__Stainless",
+     "kind": "LM",
+     "mat": "Stainless",
+     "group": ""
+    },
+    {
+     "name": "LM_KIT__Appliance_White",
+     "kind": "LM",
+     "mat": "Appliance_White",
+     "group": ""
+    }
+   ]
+  }
+ },
+ "exposure": 0.699999988079071,
+ "look": "AgX - Medium High Contrast"
+}

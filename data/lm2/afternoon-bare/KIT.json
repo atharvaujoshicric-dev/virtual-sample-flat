@@ -1,0 +1,73 @@
+{
+ "set": "afternoon-bare",
+ "enc": {
+  "k": 512.0,
+  "xmax": 64.0
+ },
+ "lut": "lut.png",
+ "lutN": 33,
+ "chunks": {
+  "ROOM_KIT": {
+   "room": "KIT",
+   "chunk": "ROOM_KIT",
+   "nodes": [
+    {
+     "name": "LM_KIT__Sill_Marble",
+     "kind": "LM",
+     "mat": "Sill_Marble",
+     "group": ""
+    },
+    {
+     "name": "LM_KIT__Facade_Paint",
+     "kind": "LM",
+     "mat": "Facade_Paint",
+     "group": ""
+    },
+    {
+     "name": "LM_KIT__Wall_Cap",
+     "kind": "LM",
+     "mat": "Wall_Cap",
+     "group": ""
+    },
+    {
+     "name": "LM_KIT__Wall_Paint_Warm",
+     "kind": "LM",
+     "mat": "Wall_Paint_Warm",
+     "group": ""
+    },
+    {
+     "name": "LM_KIT__Reveal_Paint",
+     "kind": "LM",
+     "mat": "Reveal_Paint",
+     "group": ""
+    },
+    {
+     "name": "LM_KIT__Skirting",
+     "kind": "LM",
+     "mat": "Skirting",
+     "group": ""
+    },
+    {
+     "name": "LM_KIT__Floor_Kitchen",
+     "kind": "LM",
+     "mat": "Floor_Kitchen",
+     "group": ""
+    },
+    {
+     "name": "CEIL_KIT",
+     "kind": "CEIL",
+     "mat": "",
+     "group": ""
+    },
+    {
+     "name": "LM_KIT__Alu_Bronze",
+     "kind": "LM",
+     "mat": "Alu_Bronze",
+     "group": ""
+    }
+   ]
+  }
+ },
+ "exposure": 1.350000023841858,
+ "look": "AgX - Medium High Contrast"
+}

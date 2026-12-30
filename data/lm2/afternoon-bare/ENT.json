@@ -1,0 +1,73 @@
+{
+ "set": "afternoon-bare",
+ "enc": {
+  "k": 512.0,
+  "xmax": 64.0
+ },
+ "lut": "lut.png",
+ "lutN": 33,
+ "chunks": {
+  "ROOM_ENT": {
+   "room": "ENT",
+   "chunk": "ROOM_ENT",
+   "nodes": [
+    {
+     "name": "LM_ENT__Reveal_Paint",
+     "kind": "LM",
+     "mat": "Reveal_Paint",
+     "group": ""
+    },
+    {
+     "name": "LM_ENT__Wall_Paint_Warm",
+     "kind": "LM",
+     "mat": "Wall_Paint_Warm",
+     "group": ""
+    },
+    {
+     "name": "LM_ENT__Wall_Cap",
+     "kind": "LM",
+     "mat": "Wall_Cap",
+     "group": ""
+    },
+    {
+     "name": "LM_ENT__Facade_Paint",
+     "kind": "LM",
+     "mat": "Facade_Paint",
+     "group": ""
+    },
+    {
+     "name": "LM_ENT__Skirting",
+     "kind": "LM",
+     "mat": "Skirting",
+     "group": ""
+    },
+    {
+     "name": "LM_ENT__Floor_Marble",
+     "kind": "LM",
+     "mat": "Floor_Marble",
+     "group": ""
+    },
+    {
+     "name": "CEIL_ENT",
+     "kind": "CEIL",
+     "mat": "",
+     "group": ""
+    },
+    {
+     "name": "LM_ENT__Walnut_Veneer",
+     "kind": "LM",
+     "mat": "Walnut_Veneer",
+     "group": ""
+    },
+    {
+     "name": "LM_ENT__Brushed_Brass",
+     "kind": "LM",
+     "mat": "Brushed_Brass",
+     "group": ""
+    }
+   ]
+  }
+ },
+ "exposure": 1.350000023841858,
+ "look": "AgX - Medium High Contrast"
+}

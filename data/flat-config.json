@@ -1,0 +1,1098 @@
+{
+ "version": 1,
+ "generatedBy": "tools/gen_flat_config.py from blender/plan.py",
+ "directionalPlan": {
+  "expected": "N.webp",
+  "found": false,
+  "used": "starter/floorplan.webp",
+  "convention": "plan top = North, bottom = South, right = East, left = West (as described for N.webp)",
+  "note": "N.webp was not found in the repository or on this computer; replace northOffsetDeg if a surveyed bearing is available."
+ },
+ "northOffsetDeg": 0.0,
+ "location": {
+  "name": "Pune, Maharashtra, India",
+  "lat": 18.5204,
+  "lon": 73.8567,
+  "timezone": "Asia/Kolkata",
+  "utcOffsetHours": 5.5,
+  "note": "City-centre coordinates; the exact site is not specified in the project files."
+ },
+ "transform": {
+  "planToModel": "X = (px - 3.0) / 84.5 (east, m);  Y = (882.0 - py) / 87.0 (north, m)",
+  "modelToThree": "three (x, y, z) = (X, Z, -Y): three -Z = north, +X = east",
+  "verified": "Model axes checked against blender/plan.py walls/openings, meta.json plan block and the sun azimuth convention in blender/lib_env.py (0 = +X east, 90 = +Y north)."
+ },
+ "floorLevel": 0.0,
+ "slab": 3.0,
+ "doorHeight": 2.1,
+ "sliderHeight": 2.4,
+ "bbox": [
+  0.1538,
+  0.1379,
+  13.4675,
+  10.092
+ ],
+ "centre": {
+  "interior": [
+   6.8662,
+   4.9179
+  ],
+  "withBalconies": [
+   7.1183,
+   5.6296
+  ],
+  "method": "Area-weighted centroid of the room rectangles from plan.py. \"interior\" excludes the two balconies (default for the Vastu grid)."
+ },
+ "areas": {
+  "interior": 83.32,
+  "withBalconies": 100.76,
+  "unit": "m2 (clear room rectangles, walls excluded)"
+ },
+ "rooms": {
+  "LIV": {
+   "label": "Living Room",
+   "floor": "marble",
+   "ceil": 2.85,
+   "rects": [
+    [
+     6.8994,
+     4.9655,
+     10.1775,
+     8.0
+    ]
+   ],
+   "area": 9.95,
+   "balcony": false,
+   "printed": [
+    3.2,
+    5.18
+   ]
+  },
+  "DIN": {
+   "label": "Dining",
+   "floor": "marble",
+   "ceil": 2.85,
+   "rects": [
+    [
+     5.3136,
+     2.8161,
+     10.1775,
+     4.9655
+    ],
+    [
+     5.3136,
+     4.9655,
+     6.8994,
+     5.2529
+    ]
+   ],
+   "area": 10.91,
+   "balcony": false,
+   "printed": [
+    1.52,
+    2.44
+   ]
+  },
+  "PAS": {
+   "label": "Passage",
+   "floor": "marble",
+   "ceil": 2.85,
+   "rects": [
+    [
+     3.5976,
+     4.3218,
+     5.3136,
+     5.2529
+    ]
+   ],
+   "area": 1.6,
+   "balcony": false,
+   "printed": null
+  },
+  "ENT": {
+   "label": "Entrance Lobby",
+   "floor": "marble",
+   "ceil": 2.7,
+   "rects": [
+    [
+     8.7811,
+     1.3448,
+     10.1893,
+     2.8161
+    ],
+    [
+     10.1893,
+     1.5057,
+     10.3314,
+     2.5057
+    ]
+   ],
+   "area": 2.21,
+   "balcony": false,
+   "printed": [
+    1.37,
+    1.65
+   ]
+  },
+  "KIT": {
+   "label": "Kitchen",
+   "floor": "kitchen",
+   "ceil": 2.75,
+   "rects": [
+    [
+     4.7101,
+     0.1379,
+     8.6272,
+     2.6782
+    ],
+    [
+     7.3846,
+     2.6782,
+     8.6272,
+     2.8161
+    ]
+   ],
+   "area": 10.12,
+   "balcony": false,
+   "printed": [
+    3.81,
+    2.59
+   ]
+  },
+  "MBR": {
+   "label": "Master Bedroom",
+   "floor": "wood",
+   "ceil": 2.85,
+   "rects": [
+    [
+     0.1538,
+     4.3218,
+     3.3728,
+     8.2759
+    ],
+    [
+     3.3728,
+     4.3333,
+     3.5976,
+     5.2299
+    ]
+   ],
+   "area": 12.93,
+   "balcony": false,
+   "printed": [
+    3.2,
+    3.96
+   ]
+  },
+  "BR1": {
+   "label": "Bedroom 2",
+   "floor": "wood",
+   "ceil": 2.85,
+   "rects": [
+    [
+     3.5976,
+     5.3793,
+     6.6509,
+     9.0575
+    ],
+    [
+     3.6568,
+     5.2529,
+     4.5562,
+     5.3793
+    ]
+   ],
+   "area": 11.34,
+   "balcony": false,
+   "printed": [
+    3.05,
+    3.66
+   ]
+  },
+  "BR3": {
+   "label": "Bedroom 3",
+   "floor": "wood",
+   "ceil": 2.85,
+   "rects": [
+    [
+     10.3314,
+     4.046,
+     13.3846,
+     8.0
+    ],
+    [
+     10.3314,
+     2.8161,
+     11.929,
+     4.046
+    ],
+    [
+     10.1775,
+     2.8506,
+     10.3314,
+     3.7471
+    ]
+   ],
+   "area": 14.18,
+   "balcony": false,
+   "printed": [
+    3.05,
+    3.96
+   ]
+  },
+  "TLTM": {
+   "label": "Master Toilet",
+   "floor": "bath",
+   "ceil": 2.45,
+   "rects": [
+    [
+     0.1538,
+     2.8161,
+     2.6627,
+     4.1724
+    ],
+    [
+     1.7396,
+     4.1724,
+     2.497,
+     4.3218
+    ]
+   ],
+   "area": 3.52,
+   "balcony": false,
+   "printed": [
+    2.44,
+    1.37
+   ]
+  },
+  "TLTC": {
+   "label": "Common Toilet",
+   "floor": "bath",
+   "ceil": 2.45,
+   "rects": [
+    [
+     2.8166,
+     2.8161,
+     5.1598,
+     4.1724
+    ],
+    [
+     4.3669,
+     4.1724,
+     5.1243,
+     4.3218
+    ]
+   ],
+   "area": 3.29,
+   "balcony": false,
+   "printed": [
+    2.29,
+    1.37
+   ]
+  },
+  "TLT3": {
+   "label": "Toilet (Bedroom 3)",
+   "floor": "bath",
+   "ceil": 2.45,
+   "rects": [
+    [
+     12.071,
+     1.4828,
+     13.3846,
+     3.8966
+    ],
+    [
+     11.929,
+     3.069,
+     12.071,
+     3.8161
+    ]
+   ],
+   "area": 3.28,
+   "balcony": false,
+   "printed": [
+    1.37,
+    2.44
+   ]
+  },
+  "BALM": {
+   "label": "Master Balcony",
+   "floor": "deck",
+   "ceil": 2.95,
+   "rects": [
+    [
+     0.1538,
+     8.4368,
+     3.432,
+     9.4828
+    ],
+    [
+     0.6864,
+     8.2759,
+     2.8994,
+     8.4368
+    ]
+   ],
+   "area": 3.79,
+   "balcony": true,
+   "printed": [
+    3.2,
+    0.93
+   ]
+  },
+  "BAL": {
+   "label": "Living Balcony",
+   "floor": "deck",
+   "ceil": 2.95,
+   "rects": [
+    [
+     6.8047,
+     8.1494,
+     13.4675,
+     10.092
+    ],
+    [
+     7.2426,
+     8.0,
+     9.7515,
+     8.1494
+    ],
+    [
+     10.7929,
+     8.0,
+     13.0059,
+     8.1494
+    ]
+   ],
+   "area": 13.65,
+   "balcony": true,
+   "printed": [
+    6.38,
+    1.53
+   ]
+  }
+ },
+ "walls": {
+  "balM_left": {
+   "rect": [
+    0.0,
+    8.4368,
+    0.1538,
+    9.4828
+   ],
+   "exterior": true,
+   "faces": "W",
+   "rooms": [
+    "BALM"
+   ]
+  },
+  "west": {
+   "rect": [
+    0.0,
+    2.6667,
+    0.1538,
+    8.4368
+   ],
+   "exterior": true,
+   "faces": "W",
+   "rooms": [
+    "MBR",
+    "TLTM"
+   ]
+  },
+  "mbr_bal": {
+   "rect": [
+    0.1538,
+    8.2759,
+    3.5976,
+    8.4368
+   ],
+   "exterior": false,
+   "faces": null,
+   "rooms": [
+    "BALM",
+    "MBR"
+   ]
+  },
+  "balM_right": {
+   "rect": [
+    3.432,
+    8.4368,
+    3.5976,
+    9.4828
+   ],
+   "exterior": false,
+   "faces": null,
+   "rooms": [
+    "BALM",
+    "BR1"
+   ]
+  },
+  "mbr_br1": {
+   "rect": [
+    3.3728,
+    4.1724,
+    3.5976,
+    8.2759
+   ],
+   "exterior": false,
+   "faces": null,
+   "rooms": [
+    "BR1",
+    "MBR",
+    "PAS"
+   ]
+  },
+  "br1_north": {
+   "rect": [
+    3.5976,
+    9.0575,
+    6.8994,
+    9.1954
+   ],
+   "exterior": true,
+   "faces": "N",
+   "rooms": [
+    "BR1"
+   ]
+  },
+  "bal_west": {
+   "rect": [
+    6.6746,
+    9.0575,
+    6.8047,
+    10.092
+   ],
+   "exterior": true,
+   "faces": "W",
+   "rooms": [
+    "BAL"
+   ]
+  },
+  "br1_liv": {
+   "rect": [
+    6.6509,
+    5.2529,
+    6.8994,
+    9.0575
+   ],
+   "exterior": false,
+   "faces": null,
+   "rooms": [
+    "BAL",
+    "BR1",
+    "LIV"
+   ]
+  },
+  "br1_south": {
+   "rect": [
+    3.5976,
+    5.2529,
+    6.8994,
+    5.3793
+   ],
+   "exterior": false,
+   "faces": null,
+   "rooms": [
+    "BR1",
+    "DIN",
+    "PAS"
+   ]
+  },
+  "liv_north": {
+   "rect": [
+    6.8047,
+    8.0,
+    10.3314,
+    8.1494
+   ],
+   "exterior": false,
+   "faces": null,
+   "rooms": [
+    "BAL",
+    "LIV"
+   ]
+  },
+  "liv_br3": {
+   "rect": [
+    10.1775,
+    2.6667,
+    10.3314,
+    8.0
+   ],
+   "exterior": false,
+   "faces": null,
+   "rooms": [
+    "BR3",
+    "DIN",
+    "LIV"
+   ]
+  },
+  "column": {
+   "rect": [
+    10.1065,
+    3.7816,
+    10.1775,
+    4.9655
+   ],
+   "exterior": false,
+   "faces": null,
+   "rooms": [
+    "BR3",
+    "DIN"
+   ]
+  },
+  "br3_north": {
+   "rect": [
+    10.3314,
+    8.0,
+    13.5858,
+    8.1494
+   ],
+   "exterior": false,
+   "faces": null,
+   "rooms": [
+    "BAL",
+    "BR3"
+   ]
+  },
+  "east_bal": {
+   "rect": [
+    13.4675,
+    8.1494,
+    13.5858,
+    10.092
+   ],
+   "exterior": true,
+   "faces": "E",
+   "rooms": [
+    "BAL"
+   ]
+  },
+  "east": {
+   "rect": [
+    13.3846,
+    1.3333,
+    13.5858,
+    8.0
+   ],
+   "exterior": true,
+   "faces": "E",
+   "rooms": [
+    "BR3",
+    "TLT3"
+   ]
+  },
+  "br3_south": {
+   "rect": [
+    11.3373,
+    3.8966,
+    13.3846,
+    4.046
+   ],
+   "exterior": false,
+   "faces": null,
+   "rooms": [
+    "BR3",
+    "TLT3"
+   ]
+  },
+  "tlt3_west": {
+   "rect": [
+    11.929,
+    1.3333,
+    12.071,
+    3.8966
+   ],
+   "exterior": false,
+   "faces": null,
+   "rooms": [
+    "BR3",
+    "TLT3"
+   ]
+  },
+  "tlt3_south": {
+   "rect": [
+    12.071,
+    1.3333,
+    13.3846,
+    1.4828
+   ],
+   "exterior": true,
+   "faces": "S",
+   "rooms": [
+    "TLT3"
+   ]
+  },
+  "ent_top": {
+   "rect": [
+    10.3314,
+    2.6782,
+    11.929,
+    2.8161
+   ],
+   "exterior": true,
+   "faces": "S",
+   "rooms": [
+    "BR3"
+   ]
+  },
+  "ent_east": {
+   "rect": [
+    10.1893,
+    1.2069,
+    10.3314,
+    2.6782
+   ],
+   "exterior": true,
+   "faces": "E",
+   "rooms": [
+    "ENT"
+   ]
+  },
+  "lob_kit": {
+   "rect": [
+    8.6272,
+    0.0,
+    8.7811,
+    2.8161
+   ],
+   "exterior": false,
+   "faces": null,
+   "rooms": [
+    "ENT",
+    "KIT"
+   ]
+  },
+  "lob_south": {
+   "rect": [
+    8.7811,
+    1.2069,
+    10.1893,
+    1.3448
+   ],
+   "exterior": true,
+   "faces": "S",
+   "rooms": [
+    "ENT"
+   ]
+  },
+  "kit_south": {
+   "rect": [
+    4.5562,
+    0.0,
+    8.6272,
+    0.1379
+   ],
+   "exterior": true,
+   "faces": "S",
+   "rooms": [
+    "KIT"
+   ]
+  },
+  "kit_west": {
+   "rect": [
+    4.5562,
+    0.1379,
+    4.7101,
+    2.6782
+   ],
+   "exterior": true,
+   "faces": "W",
+   "rooms": [
+    "KIT"
+   ]
+  },
+  "south": {
+   "rect": [
+    0.0,
+    2.6782,
+    7.3846,
+    2.8161
+   ],
+   "exterior": false,
+   "faces": null,
+   "rooms": [
+    "DIN",
+    "KIT",
+    "TLTC",
+    "TLTM"
+   ]
+  },
+  "tlt_mid": {
+   "rect": [
+    2.6627,
+    2.8161,
+    2.8166,
+    4.1724
+   ],
+   "exterior": false,
+   "faces": null,
+   "rooms": [
+    "TLTC",
+    "TLTM"
+   ]
+  },
+  "tlt_din": {
+   "rect": [
+    5.1598,
+    2.8161,
+    5.3136,
+    4.3218
+   ],
+   "exterior": false,
+   "faces": null,
+   "rooms": [
+    "DIN",
+    "TLTC"
+   ]
+  },
+  "tlt_north": {
+   "rect": [
+    0.1538,
+    4.1724,
+    5.3136,
+    4.3218
+   ],
+   "exterior": false,
+   "faces": null,
+   "rooms": [
+    "MBR",
+    "PAS",
+    "TLTC",
+    "TLTM"
+   ]
+  }
+ },
+ "openings": [
+  {
+   "id": "D_MBR",
+   "wall": "mbr_br1",
+   "axis": "y",
+   "box": [
+    3.3728,
+    4.3333,
+    3.5976,
+    5.2299
+   ],
+   "z0": 0.0,
+   "z1": 2.1,
+   "kind": "door",
+   "sides": {
+    "E": "PAS",
+    "W": "MBR"
+   },
+   "facing": null,
+   "exterior": false,
+   "toBalcony": false
+  },
+  {
+   "id": "D_BR1",
+   "wall": "br1_south",
+   "axis": "x",
+   "box": [
+    3.6568,
+    5.2529,
+    4.5562,
+    5.3793
+   ],
+   "z0": 0.0,
+   "z1": 2.1,
+   "kind": "door",
+   "sides": {
+    "N": "BR1",
+    "S": "PAS"
+   },
+   "facing": null,
+   "exterior": false,
+   "toBalcony": false
+  },
+  {
+   "id": "D_BR3",
+   "wall": "liv_br3",
+   "axis": "y",
+   "box": [
+    10.1775,
+    2.8506,
+    10.3314,
+    3.7471
+   ],
+   "z0": 0.0,
+   "z1": 2.1,
+   "kind": "door",
+   "sides": {
+    "E": "BR3",
+    "W": "DIN"
+   },
+   "facing": null,
+   "exterior": false,
+   "toBalcony": false
+  },
+  {
+   "id": "D_TLTM",
+   "wall": "tlt_north",
+   "axis": "x",
+   "box": [
+    1.7396,
+    4.1724,
+    2.497,
+    4.3218
+   ],
+   "z0": 0.0,
+   "z1": 2.1,
+   "kind": "door",
+   "sides": {
+    "N": "MBR",
+    "S": "TLTM"
+   },
+   "facing": null,
+   "exterior": false,
+   "toBalcony": false
+  },
+  {
+   "id": "D_TLTC",
+   "wall": "tlt_north",
+   "axis": "x",
+   "box": [
+    4.3669,
+    4.1724,
+    5.1243,
+    4.3218
+   ],
+   "z0": 0.0,
+   "z1": 2.1,
+   "kind": "door",
+   "sides": {
+    "N": "PAS",
+    "S": "TLTC"
+   },
+   "facing": null,
+   "exterior": false,
+   "toBalcony": false
+  },
+  {
+   "id": "D_TLT3",
+   "wall": "tlt3_west",
+   "axis": "y",
+   "box": [
+    11.929,
+    3.069,
+    12.071,
+    3.8161
+   ],
+   "z0": 0.0,
+   "z1": 2.1,
+   "kind": "door",
+   "sides": {
+    "E": "TLT3",
+    "W": "BR3"
+   },
+   "facing": null,
+   "exterior": false,
+   "toBalcony": false
+  },
+  {
+   "id": "D_MAIN",
+   "wall": "ent_east",
+   "axis": "y",
+   "box": [
+    10.1893,
+    1.5057,
+    10.3314,
+    2.5057
+   ],
+   "z0": 0.0,
+   "z1": 2.1,
+   "kind": "main",
+   "sides": {
+    "E": null,
+    "W": "ENT"
+   },
+   "facing": "E",
+   "exterior": false,
+   "toBalcony": false
+  },
+  {
+   "id": "S_MBR",
+   "wall": "mbr_bal",
+   "axis": "x",
+   "box": [
+    0.6864,
+    8.2759,
+    2.8994,
+    8.4368
+   ],
+   "z0": 0.0,
+   "z1": 2.4,
+   "kind": "slider",
+   "sides": {
+    "N": "BALM",
+    "S": "MBR"
+   },
+   "facing": "N",
+   "exterior": true,
+   "toBalcony": true
+  },
+  {
+   "id": "S_LIV",
+   "wall": "liv_north",
+   "axis": "x",
+   "box": [
+    7.2426,
+    8.0,
+    9.7515,
+    8.1494
+   ],
+   "z0": 0.0,
+   "z1": 2.4,
+   "kind": "slider",
+   "sides": {
+    "N": "BAL",
+    "S": "LIV"
+   },
+   "facing": "N",
+   "exterior": true,
+   "toBalcony": true
+  },
+  {
+   "id": "S_BR3",
+   "wall": "br3_north",
+   "axis": "x",
+   "box": [
+    10.7929,
+    8.0,
+    13.0059,
+    8.1494
+   ],
+   "z0": 0.0,
+   "z1": 2.4,
+   "kind": "slider",
+   "sides": {
+    "N": "BAL",
+    "S": "BR3"
+   },
+   "facing": "N",
+   "exterior": true,
+   "toBalcony": true
+  },
+  {
+   "id": "W_BR1",
+   "wall": "br1_north",
+   "axis": "x",
+   "box": [
+    4.0237,
+    9.0575,
+    6.2367,
+    9.1954
+   ],
+   "z0": 0.6,
+   "z1": 2.4,
+   "kind": "window",
+   "sides": {
+    "N": null,
+    "S": "BR1"
+   },
+   "facing": "N",
+   "exterior": true,
+   "toBalcony": false
+  },
+  {
+   "id": "W_BR3",
+   "wall": "east",
+   "axis": "y",
+   "box": [
+    13.3846,
+    4.2184,
+    13.5858,
+    5.9195
+   ],
+   "z0": 0.6,
+   "z1": 2.4,
+   "kind": "window",
+   "sides": {
+    "E": null,
+    "W": "BR3"
+   },
+   "facing": "E",
+   "exterior": true,
+   "toBalcony": false
+  },
+  {
+   "id": "W_KIT",
+   "wall": "kit_west",
+   "axis": "y",
+   "box": [
+    4.5562,
+    0.4368,
+    4.7101,
+    2.3218
+   ],
+   "z0": 1.0,
+   "z1": 2.2,
+   "kind": "window",
+   "sides": {
+    "E": "KIT",
+    "W": null
+   },
+   "facing": "W",
+   "exterior": true,
+   "toBalcony": false
+  },
+  {
+   "id": "V_TLTM",
+   "wall": "south",
+   "axis": "x",
+   "box": [
+    1.1834,
+    2.6782,
+    1.8935,
+    2.8161
+   ],
+   "z0": 1.65,
+   "z1": 2.2,
+   "kind": "vent",
+   "sides": {
+    "N": "TLTM",
+    "S": null
+   },
+   "facing": "S",
+   "exterior": true,
+   "toBalcony": false
+  },
+  {
+   "id": "V_TLTC",
+   "wall": "south",
+   "axis": "x",
+   "box": [
+    2.9467,
+    2.6782,
+    3.6213,
+    2.8161
+   ],
+   "z0": 1.65,
+   "z1": 2.2,
+   "kind": "vent",
+   "sides": {
+    "N": "TLTC",
+    "S": null
+   },
+   "facing": "S",
+   "exterior": true,
+   "toBalcony": false
+  }
+ ],
+ "railings": [
+  [
+   0.1538,
+   9.4828,
+   3.432,
+   9.4828
+  ],
+  [
+   6.8047,
+   10.092,
+   13.4675,
+   10.092
+  ]
+ ]
+}

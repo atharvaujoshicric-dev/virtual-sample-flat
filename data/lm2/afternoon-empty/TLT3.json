@@ -1,0 +1,95 @@
+{
+ "set": "afternoon-empty",
+ "enc": {
+  "k": 512.0,
+  "xmax": 64.0
+ },
+ "lut": "lut.png",
+ "lutN": 33,
+ "chunks": {
+  "ROOM_TLT3": {
+   "room": "TLT3",
+   "chunk": "ROOM_TLT3",
+   "nodes": [
+    {
+     "name": "LM_TLT3__Reveal_Paint",
+     "kind": "LM",
+     "mat": "Reveal_Paint",
+     "group": ""
+    },
+    {
+     "name": "LM_TLT3__Facade_Paint",
+     "kind": "LM",
+     "mat": "Facade_Paint",
+     "group": ""
+    },
+    {
+     "name": "LM_TLT3__Wall_Cap",
+     "kind": "LM",
+     "mat": "Wall_Cap",
+     "group": ""
+    },
+    {
+     "name": "LM_TLT3__Bath_Wall_Stone",
+     "kind": "LM",
+     "mat": "Bath_Wall_Stone",
+     "group": ""
+    },
+    {
+     "name": "LM_TLT3__Floor_Bath",
+     "kind": "LM",
+     "mat": "Floor_Bath",
+     "group": ""
+    },
+    {
+     "name": "CEIL_TLT3",
+     "kind": "CEIL",
+     "mat": "",
+     "group": ""
+    },
+    {
+     "name": "LM_TLT3__Door_Veneer",
+     "kind": "LM",
+     "mat": "Door_Veneer",
+     "group": ""
+    },
+    {
+     "name": "LM_TLT3__Walnut_Veneer",
+     "kind": "LM",
+     "mat": "Walnut_Veneer",
+     "group": ""
+    },
+    {
+     "name": "LM_TLT3__Quartz_Counter",
+     "kind": "LM",
+     "mat": "Quartz_Counter",
+     "group": ""
+    },
+    {
+     "name": "LM_TLT3__Ceramic_White",
+     "kind": "LM",
+     "mat": "Ceramic_White",
+     "group": ""
+    },
+    {
+     "name": "LM_TLT3__Gunmetal",
+     "kind": "LM",
+     "mat": "Gunmetal",
+     "group": ""
+    },
+    {
+     "name": "LM_TLT3__Mirror",
+     "kind": "LM",
+     "mat": "Mirror",
+     "group": ""
+    },
+    {
+     "name": "DOOR_D_TLT3",
+     "kind": "DOOR"
+    }
+   ]
+  }
+ },
+ "exposure": 1.350000023841858,
+ "look": "AgX - Medium High Contrast"
+}

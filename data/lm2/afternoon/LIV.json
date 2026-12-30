@@ -1,0 +1,175 @@
+{
+ "set": "afternoon",
+ "enc": {
+  "k": 512.0,
+  "xmax": 64.0
+ },
+ "lut": "lut.png",
+ "lutN": 33,
+ "chunks": {
+  "ROOM_LIV": {
+   "room": "LIV",
+   "chunk": "ROOM_LIV",
+   "nodes": [
+    {
+     "name": "LM_LIV__Wall_Cap",
+     "kind": "LM",
+     "mat": "Wall_Cap",
+     "group": ""
+    },
+    {
+     "name": "LM_LIV__Wall_Paint_Warm",
+     "kind": "LM",
+     "mat": "Wall_Paint_Warm",
+     "group": ""
+    },
+    {
+     "name": "LM_LIV__Skirting",
+     "kind": "LM",
+     "mat": "Skirting",
+     "group": ""
+    },
+    {
+     "name": "LM_LIV__Floor_Marble",
+     "kind": "LM",
+     "mat": "Floor_Marble",
+     "group": ""
+    },
+    {
+     "name": "CEIL_LIV",
+     "kind": "CEIL",
+     "mat": "",
+     "group": ""
+    },
+    {
+     "name": "LM_LIV__Marble_Feature",
+     "kind": "LM",
+     "mat": "Marble_Feature",
+     "group": ""
+    },
+    {
+     "name": "LM_LIV__Walnut_Veneer",
+     "kind": "LM",
+     "mat": "Walnut_Veneer",
+     "group": ""
+    },
+    {
+     "name": "LM_LIV__Walnut_Dark",
+     "kind": "LM",
+     "mat": "Walnut_Dark",
+     "group": ""
+    },
+    {
+     "name": "LM_LIV__LED_Warm",
+     "kind": "LM",
+     "mat": "LED_Warm",
+     "group": ""
+    },
+    {
+     "name": "LM_LIV__TV_Body",
+     "kind": "LM",
+     "mat": "TV_Body",
+     "group": ""
+    },
+    {
+     "name": "FIX_LIV__TVW_tvscreen__TV_Screen",
+     "kind": "FIX",
+     "mat": "",
+     "group": "TVW_tvscreen"
+    },
+    {
+     "name": "FURN_LIV__Sofa__Walnut_Dark",
+     "kind": "FURN",
+     "mat": "",
+     "group": "Sofa"
+    },
+    {
+     "name": "FURN_LIV__Sofa__Fab_Sofa_Greige",
+     "kind": "FURN",
+     "mat": "",
+     "group": "Sofa"
+    },
+    {
+     "name": "FURN_LIV__Sofa__Fab_Cush_Sage",
+     "kind": "FURN",
+     "mat": "",
+     "group": "Sofa"
+    },
+    {
+     "name": "FURN_LIV__Sofa__Fab_Cush_Cream",
+     "kind": "FURN",
+     "mat": "",
+     "group": "Sofa"
+    },
+    {
+     "name": "FURN_LIV__Sofa__Fab_Cush_Rust",
+     "kind": "FURN",
+     "mat": "",
+     "group": "Sofa"
+    },
+    {
+     "name": "FURN_LIV__Sofa__Fab_Cush_Taupe",
+     "kind": "FURN",
+     "mat": "",
+     "group": "Sofa"
+    },
+    {
+     "name": "FURN_LIV__CoffeeTable__Travertine_Table",
+     "kind": "FURN",
+     "mat": "",
+     "group": "CoffeeTable"
+    },
+    {
+     "name": "FURN_LIV__Rug_Living__Rug_Wool",
+     "kind": "FURN",
+     "mat": "",
+     "group": "Rug_Living"
+    },
+    {
+     "name": "FURN_LIV__Art_Sofa_frame__Walnut_Dark",
+     "kind": "FURN",
+     "mat": "",
+     "group": "Art_Sofa_frame"
+    },
+    {
+     "name": "FURN_LIV__Art_Sofa_canvas__Art_Abstract_1",
+     "kind": "FURN",
+     "mat": "",
+     "group": "Art_Sofa_canvas"
+    },
+    {
+     "name": "FIX_LIV__Curt_LIV_track__Black_Metal",
+     "kind": "FIX",
+     "mat": "",
+     "group": "Curt_LIV_track"
+    },
+    {
+     "name": "SHEER_LIV__Curt_LIV_sheerL",
+     "kind": "SHEER",
+     "mat": "",
+     "group": "Curt_LIV_sheerL"
+    },
+    {
+     "name": "SHEER_LIV__Curt_LIV_sheerR",
+     "kind": "SHEER",
+     "mat": "",
+     "group": "Curt_LIV_sheerR"
+    },
+    {
+     "name": "FIX_LIV__Curt_LIV_drapeL__Fab_Drape_Taupe",
+     "kind": "FIX",
+     "mat": "",
+     "group": "Curt_LIV_drapeL"
+    },
+    {
+     "name": "FIX_LIV__Curt_LIV_drapeR__Fab_Drape_Taupe",
+     "kind": "FIX",
+     "mat": "",
+     "group": "Curt_LIV_drapeR"
+    }
+   ]
+  }
+ },
+ "exposure": 1.350000023841858,
+ "look": "AgX - Medium High Contrast"
+}

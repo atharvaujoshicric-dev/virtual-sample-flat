@@ -120,7 +120,8 @@
   "morning-dark",
   "afternoon-dark",
   "night-dark",
-  "afternoon-empty"
+  "afternoon-empty",
+  "afternoon-bare"
  ],
  "plan": {
   "src": "floorplan.webp",

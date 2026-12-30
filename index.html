@@ -12,8 +12,8 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <title>3 BHK Residence — Virtual Sample Flat</title>
 <meta name="description" content="Virtual sample flat: Cycles-rendered 360° panoramas and a free-walk 3D model with baked lighting, built from the architectural floor plan.">
-  <script type="module" crossorigin src="/virtual-sample-flat/assets/index-C3AzcGKl.js"></script>
-  <link rel="stylesheet" crossorigin href="/virtual-sample-flat/assets/index-C_lfwf-k.css">
+  <script type="module" crossorigin src="/virtual-sample-flat/assets/index-CClJmA2H.js"></script>
+  <link rel="stylesheet" crossorigin href="/virtual-sample-flat/assets/index-U01kWqP9.css">
 </head>
 <body>
 <canvas id="c"></canvas>
@@ -59,10 +59,10 @@
     <button data-f="light"><i style="background:linear-gradient(135deg,#d8c4a4 50%,#f3f1ec 50%)"></i>Light Oak<small>bleached oak · linen white</small></button>
     <button data-f="dark"><i style="background:linear-gradient(135deg,#3a2a20 50%,#8f8a84 50%)"></i>Dark Contemporary<small>dark walnut · grey stone · graphite</small></button>
   </div>
-  <h5>Furniture</h5>
-  <div id="furn" class="opts row"><button data-u="1">Furnished</button><button data-u="0">Empty</button></div>
+  <h5>Furnishing</h5>
+  <div id="furn" class="opts row"><button data-u="1" title="Fully furnished, as designed">Furnished</button><button data-u="0" title="Built-in wardrobes, kitchen, TV wall and curtains only">Semi</button><button data-u="b" title="Bare shell: no carpentry, kitchen, curtains or furniture">Bare shell</button></div>
   <button id="cmpbtn" class="wide" title="Before / after slider in the 360° photos">Compare with Classic</button>
-  <p class="note">Each option is a separate photoreal render. Every finish has its own morning, afternoon and night render; the empty flat is shown in afternoon light.</p>
+  <p class="note">Each option is a separate photoreal render. Every finish has its own morning, afternoon and night render; semi-furnished and bare shell are shown in afternoon light. Furnishing options are illustrative, not a specification of what is included.</p>
   <h5>Display quality</h5>
   <div id="quality" class="opts row"><button data-q="perf">Performance</button><button data-q="high" class="on">High</button><button data-q="ultra">Ultra</button></div>
 </div>
@@ -103,12 +103,16 @@
   <div class="opts row"><span class="lbl">Gaze navigation</span><button data-vr="gaze=false">Off</button><button data-vr="gaze=true">On</button></div>
   <div class="slider" id="vrdwellrow"><label for="vrdwell">Look time to move</label><input id="vrdwell" type="range" min="1" max="3" step="0.1"><span id="vrdwellv"></span></div>
   <div class="opts row"><span class="lbl">Turning</span><button data-vr="turn=snap30">Snap 30°</button><button data-vr="turn=snap45">Snap 45°</button><button data-vr="turn=smooth">Smooth</button></div>
+  <div class="slider"><label for="vrspeed">Movement speed</label><input id="vrspeed" type="range" min="0.5" max="2.5" step="0.1"><span id="vrspeedv"></span></div>
+  <div class="slider"><label for="vrheight">Eye height (3D walk)</label><input id="vrheight" type="range" min="1.1" max="1.9" step="0.05"><span id="vrheightv"></span></div>
+  <div class="opts row"><span class="lbl">Teleport</span><button data-vr="teleport=false">Off</button><button data-vr="teleport=true">On</button></div>
+  <div class="opts row"><span class="lbl">Comfort vignette</span><button data-vr="vignette=false">Off</button><button data-vr="vignette=true">On</button></div>
   <h5>Display</h5>
   <div class="slider" id="vripdrow"><label for="vripd">Eye separation</label><input id="vripd" type="range" min="50" max="75" step="1"><span id="vripdv"></span></div>
   <div class="slider"><label for="vrfov">Field of view</label><input id="vrfov" type="range" min="60" max="110" step="1"><span id="vrfovv"></span></div>
   <div class="opts row"><span class="lbl">Lens correction</span><button data-vr="lens=false">Off</button><button data-vr="lens=true">On</button></div>
   <div class="opts row"><span class="lbl">Quality</span><button data-vr="quality=auto">Auto</button><button data-vr="quality=perf">Performance</button><button data-vr="quality=high">High</button></div>
-  <p class="note">In VR: primary button (or a tap on the headset button) opens the door in front or moves to the room you look at · secondary goes back · View / Select recenters · Menu / Start, Esc, the Back button or a long press leaves VR.</p>
+  <p class="note">In VR: primary button (or a tap on the headset button) opens the door or slider in front, teleports to the floor you look at (3D walk) or moves to the room you look at · secondary goes back · View / Select recenters · Menu / Start, Esc, the Back button or a long press leaves VR.</p>
   <div class="opts row"><button id="vrcancel">Cancel</button><button id="vrenter" class="primary">Enter VR</button></div>
 </div>
 <div id="tourbar" class="panel"><span id="tourlabel">Guided tour</span><button id="tourstop">Stop</button></div>

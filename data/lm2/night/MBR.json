@@ -1,0 +1,209 @@
+{
+ "set": "night",
+ "enc": {
+  "k": 512.0,
+  "xmax": 64.0
+ },
+ "lut": "lut.png",
+ "lutN": 33,
+ "chunks": {
+  "ROOM_MBR": {
+   "room": "MBR",
+   "chunk": "ROOM_MBR",
+   "nodes": [
+    {
+     "name": "LM_MBR__Reveal_Paint",
+     "kind": "LM",
+     "mat": "Reveal_Paint",
+     "group": ""
+    },
+    {
+     "name": "LM_MBR__Facade_Paint",
+     "kind": "LM",
+     "mat": "Facade_Paint",
+     "group": ""
+    },
+    {
+     "name": "LM_MBR__Wall_Cap",
+     "kind": "LM",
+     "mat": "Wall_Cap",
+     "group": ""
+    },
+    {
+     "name": "LM_MBR__Wall_Paint_Bed",
+     "kind": "LM",
+     "mat": "Wall_Paint_Bed",
+     "group": ""
+    },
+    {
+     "name": "LM_MBR__Skirting",
+     "kind": "LM",
+     "mat": "Skirting",
+     "group": ""
+    },
+    {
+     "name": "LM_MBR__Floor_Oak",
+     "kind": "LM",
+     "mat": "Floor_Oak",
+     "group": ""
+    },
+    {
+     "name": "CEIL_MBR",
+     "kind": "CEIL",
+     "mat": "",
+     "group": ""
+    },
+    {
+     "name": "LM_MBR__Door_Veneer",
+     "kind": "LM",
+     "mat": "Door_Veneer",
+     "group": ""
+    },
+    {
+     "name": "FURN_MBR__Bed_MBR__Fab_Headboard",
+     "kind": "FURN",
+     "mat": "",
+     "group": "Bed_MBR"
+    },
+    {
+     "name": "FURN_MBR__Bed_MBR__Walnut_Dark",
+     "kind": "FURN",
+     "mat": "",
+     "group": "Bed_MBR"
+    },
+    {
+     "name": "FURN_MBR__Bed_MBR__Linen_White",
+     "kind": "FURN",
+     "mat": "",
+     "group": "Bed_MBR"
+    },
+    {
+     "name": "FURN_MBR__Bed_MBR__Throw_Taupe",
+     "kind": "FURN",
+     "mat": "",
+     "group": "Bed_MBR"
+    },
+    {
+     "name": "FURN_MBR__Bed_MBR__Linen_Grey",
+     "kind": "FURN",
+     "mat": "",
+     "group": "Bed_MBR"
+    },
+    {
+     "name": "FURN_MBR__Bed_MBR__Fab_Cush_Taupe",
+     "kind": "FURN",
+     "mat": "",
+     "group": "Bed_MBR"
+    },
+    {
+     "name": "LM_MBR__Walnut_Veneer",
+     "kind": "LM",
+     "mat": "Walnut_Veneer",
+     "group": ""
+    },
+    {
+     "name": "FURN_MBR__NS_MBR_S__Walnut_Veneer",
+     "kind": "FURN",
+     "mat": "",
+     "group": "NS_MBR_S"
+    },
+    {
+     "name": "FURN_MBR__NS_MBR_S__Brushed_Brass",
+     "kind": "FURN",
+     "mat": "",
+     "group": "NS_MBR_S"
+    },
+    {
+     "name": "LM_MBR__Brushed_Brass",
+     "kind": "LM",
+     "mat": "Brushed_Brass",
+     "group": ""
+    },
+    {
+     "name": "LM_MBR__Black_Metal",
+     "kind": "LM",
+     "mat": "Black_Metal",
+     "group": ""
+    },
+    {
+     "name": "FURN_MBR__NS_MBR_N__Walnut_Veneer",
+     "kind": "FURN",
+     "mat": "",
+     "group": "NS_MBR_N"
+    },
+    {
+     "name": "FURN_MBR__NS_MBR_N__Brushed_Brass",
+     "kind": "FURN",
+     "mat": "",
+     "group": "NS_MBR_N"
+    },
+    {
+     "name": "FURN_MBR__Rug_MBR__Rug_Wool",
+     "kind": "FURN",
+     "mat": "",
+     "group": "Rug_MBR"
+    },
+    {
+     "name": "LM_MBR__Cabinet_Light_Matt",
+     "kind": "LM",
+     "mat": "Cabinet_Light_Matt",
+     "group": ""
+    },
+    {
+     "name": "FURN_MBR__TV_MBR_console__Walnut_Veneer",
+     "kind": "FURN",
+     "mat": "",
+     "group": "TV_MBR_console"
+    },
+    {
+     "name": "FURN_MBR__TV_MBR_tvbody__TV_Body",
+     "kind": "FURN",
+     "mat": "",
+     "group": "TV_MBR_tvbody"
+    },
+    {
+     "name": "FURN_MBR__TV_MBR_screen__TV_Screen",
+     "kind": "FURN",
+     "mat": "",
+     "group": "TV_MBR_screen"
+    },
+    {
+     "name": "FIX_MBR__Curt_MBR_track__Black_Metal",
+     "kind": "FIX",
+     "mat": "",
+     "group": "Curt_MBR_track"
+    },
+    {
+     "name": "SHEER_MBR__Curt_MBR_sheerL",
+     "kind": "SHEER",
+     "mat": "",
+     "group": "Curt_MBR_sheerL"
+    },
+    {
+     "name": "SHEER_MBR__Curt_MBR_sheerR",
+     "kind": "SHEER",
+     "mat": "",
+     "group": "Curt_MBR_sheerR"
+    },
+    {
+     "name": "FIX_MBR__Curt_MBR_drapeL__Fab_Drape_Taupe",
+     "kind": "FIX",
+     "mat": "",
+     "group": "Curt_MBR_drapeL"
+    },
+    {
+     "name": "FIX_MBR__Curt_MBR_drapeR__Fab_Drape_Taupe",
+     "kind": "FIX",
+     "mat": "",
+     "group": "Curt_MBR_drapeR"
+    },
+    {
+     "name": "DOOR_D_MBR",
+     "kind": "DOOR"
+    }
+   ]
+  }
+ },
+ "exposure": 0.699999988079071,
+ "look": "AgX - Medium High Contrast"
+}

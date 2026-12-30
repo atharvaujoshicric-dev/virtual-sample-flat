@@ -1,0 +1,139 @@
+{
+ "set": "night",
+ "enc": {
+  "k": 512.0,
+  "xmax": 64.0
+ },
+ "lut": "lut.png",
+ "lutN": 33,
+ "chunks": {
+  "ROOM_DIN": {
+   "room": "DIN",
+   "chunk": "ROOM_DIN",
+   "nodes": [
+    {
+     "name": "LM_DIN__Wall_Cap",
+     "kind": "LM",
+     "mat": "Wall_Cap",
+     "group": ""
+    },
+    {
+     "name": "LM_DIN__Wall_Paint_Warm",
+     "kind": "LM",
+     "mat": "Wall_Paint_Warm",
+     "group": ""
+    },
+    {
+     "name": "LM_DIN__Skirting",
+     "kind": "LM",
+     "mat": "Skirting",
+     "group": ""
+    },
+    {
+     "name": "LM_DIN__Floor_Marble",
+     "kind": "LM",
+     "mat": "Floor_Marble",
+     "group": ""
+    },
+    {
+     "name": "CEIL_DIN",
+     "kind": "CEIL",
+     "mat": "",
+     "group": ""
+    },
+    {
+     "name": "LM_DIN__Door_Veneer",
+     "kind": "LM",
+     "mat": "Door_Veneer",
+     "group": ""
+    },
+    {
+     "name": "FURN_DIN__DiningTable__Marble_White",
+     "kind": "FURN",
+     "mat": "",
+     "group": "DiningTable"
+    },
+    {
+     "name": "FURN_DIN__DiningTable__Walnut_Veneer",
+     "kind": "FURN",
+     "mat": "",
+     "group": "DiningTable"
+    },
+    {
+     "name": "FURN_DIN__DChair_N0__Fab_Boucle_Cream",
+     "kind": "FURN",
+     "mat": "",
+     "group": "DChair_N0"
+    },
+    {
+     "name": "FURN_DIN__DChair_N0__Walnut_Dark",
+     "kind": "FURN",
+     "mat": "",
+     "group": "DChair_N0"
+    },
+    {
+     "name": "FURN_DIN__DChair_S0__Fab_Boucle_Cream",
+     "kind": "FURN",
+     "mat": "",
+     "group": "DChair_S0"
+    },
+    {
+     "name": "FURN_DIN__DChair_S0__Walnut_Dark",
+     "kind": "FURN",
+     "mat": "",
+     "group": "DChair_S0"
+    },
+    {
+     "name": "FURN_DIN__DChair_N1__Fab_Boucle_Cream",
+     "kind": "FURN",
+     "mat": "",
+     "group": "DChair_N1"
+    },
+    {
+     "name": "FURN_DIN__DChair_N1__Walnut_Dark",
+     "kind": "FURN",
+     "mat": "",
+     "group": "DChair_N1"
+    },
+    {
+     "name": "FURN_DIN__DChair_S1__Fab_Boucle_Cream",
+     "kind": "FURN",
+     "mat": "",
+     "group": "DChair_S1"
+    },
+    {
+     "name": "FURN_DIN__DChair_S1__Walnut_Dark",
+     "kind": "FURN",
+     "mat": "",
+     "group": "DChair_S1"
+    },
+    {
+     "name": "LM_DIN__Black_Metal",
+     "kind": "LM",
+     "mat": "Black_Metal",
+     "group": ""
+    },
+    {
+     "name": "LM_DIN__Pendant_Diffuser",
+     "kind": "LM",
+     "mat": "Pendant_Diffuser",
+     "group": ""
+    },
+    {
+     "name": "FURN_DIN__Art_Dining_frame__Walnut_Dark",
+     "kind": "FURN",
+     "mat": "",
+     "group": "Art_Dining_frame"
+    },
+    {
+     "name": "FURN_DIN__Art_Dining_canvas__Art_Abstract_2",
+     "kind": "FURN",
+     "mat": "",
+     "group": "Art_Dining_canvas"
+    }
+   ]
+  }
+ },
+ "exposure": 0.699999988079071,
+ "look": "AgX - Medium High Contrast"
+}

@@ -1,0 +1,275 @@
+{
+ "set": "night",
+ "enc": {
+  "k": 512.0,
+  "xmax": 64.0
+ },
+ "lut": "lut.png",
+ "lutN": 33,
+ "chunks": {
+  "ROOM_BR3": {
+   "room": "BR3",
+   "chunk": "ROOM_BR3",
+   "nodes": [
+    {
+     "name": "LM_BR3__Sill_Marble",
+     "kind": "LM",
+     "mat": "Sill_Marble",
+     "group": ""
+    },
+    {
+     "name": "LM_BR3__Reveal_Paint",
+     "kind": "LM",
+     "mat": "Reveal_Paint",
+     "group": ""
+    },
+    {
+     "name": "LM_BR3__Wall_Cap",
+     "kind": "LM",
+     "mat": "Wall_Cap",
+     "group": ""
+    },
+    {
+     "name": "LM_BR3__Wall_Paint_Bed",
+     "kind": "LM",
+     "mat": "Wall_Paint_Bed",
+     "group": ""
+    },
+    {
+     "name": "LM_BR3__Facade_Paint",
+     "kind": "LM",
+     "mat": "Facade_Paint",
+     "group": ""
+    },
+    {
+     "name": "LM_BR3__Skirting",
+     "kind": "LM",
+     "mat": "Skirting",
+     "group": ""
+    },
+    {
+     "name": "LM_BR3__Floor_Oak",
+     "kind": "LM",
+     "mat": "Floor_Oak",
+     "group": ""
+    },
+    {
+     "name": "CEIL_BR3",
+     "kind": "CEIL",
+     "mat": "",
+     "group": ""
+    },
+    {
+     "name": "LM_BR3__Door_Veneer",
+     "kind": "LM",
+     "mat": "Door_Veneer",
+     "group": ""
+    },
+    {
+     "name": "LM_BR3__Alu_Bronze",
+     "kind": "LM",
+     "mat": "Alu_Bronze",
+     "group": ""
+    },
+    {
+     "name": "FURN_BR3__BalSofa__Fab_Outdoor",
+     "kind": "FURN",
+     "mat": "",
+     "group": "BalSofa"
+    },
+    {
+     "name": "FURN_BR3__Bed_BR3__Fab_Headboard",
+     "kind": "FURN",
+     "mat": "",
+     "group": "Bed_BR3"
+    },
+    {
+     "name": "FURN_BR3__Bed_BR3__Walnut_Dark",
+     "kind": "FURN",
+     "mat": "",
+     "group": "Bed_BR3"
+    },
+    {
+     "name": "FURN_BR3__Bed_BR3__Linen_White",
+     "kind": "FURN",
+     "mat": "",
+     "group": "Bed_BR3"
+    },
+    {
+     "name": "FURN_BR3__Bed_BR3__Fab_Cush_Sage",
+     "kind": "FURN",
+     "mat": "",
+     "group": "Bed_BR3"
+    },
+    {
+     "name": "FURN_BR3__Bed_BR3__Linen_Grey",
+     "kind": "FURN",
+     "mat": "",
+     "group": "Bed_BR3"
+    },
+    {
+     "name": "LM_BR3__Walnut_Veneer",
+     "kind": "LM",
+     "mat": "Walnut_Veneer",
+     "group": ""
+    },
+    {
+     "name": "FURN_BR3__NS_BR3_S__Walnut_Veneer",
+     "kind": "FURN",
+     "mat": "",
+     "group": "NS_BR3_S"
+    },
+    {
+     "name": "FURN_BR3__NS_BR3_S__Brushed_Brass",
+     "kind": "FURN",
+     "mat": "",
+     "group": "NS_BR3_S"
+    },
+    {
+     "name": "FURN_BR3__NS_BR3_S__Ceramic_Stone",
+     "kind": "FURN",
+     "mat": "",
+     "group": "NS_BR3_S"
+    },
+    {
+     "name": "FURN_BR3__NS_BR3_S__Lamp_Shade",
+     "kind": "FURN",
+     "mat": "",
+     "group": "NS_BR3_S"
+    },
+    {
+     "name": "FURN_BR3__NS_BR3_N__Walnut_Veneer",
+     "kind": "FURN",
+     "mat": "",
+     "group": "NS_BR3_N"
+    },
+    {
+     "name": "FURN_BR3__NS_BR3_N__Brushed_Brass",
+     "kind": "FURN",
+     "mat": "",
+     "group": "NS_BR3_N"
+    },
+    {
+     "name": "FURN_BR3__NS_BR3_N__Ceramic_Stone",
+     "kind": "FURN",
+     "mat": "",
+     "group": "NS_BR3_N"
+    },
+    {
+     "name": "FURN_BR3__NS_BR3_N__Lamp_Shade",
+     "kind": "FURN",
+     "mat": "",
+     "group": "NS_BR3_N"
+    },
+    {
+     "name": "FURN_BR3__Rug_BR3__Rug_Wool",
+     "kind": "FURN",
+     "mat": "",
+     "group": "Rug_BR3"
+    },
+    {
+     "name": "LM_BR3__Cabinet_Light_Matt",
+     "kind": "LM",
+     "mat": "Cabinet_Light_Matt",
+     "group": ""
+    },
+    {
+     "name": "LM_BR3__Black_Metal",
+     "kind": "LM",
+     "mat": "Black_Metal",
+     "group": ""
+    },
+    {
+     "name": "LM_BR3__Brushed_Brass",
+     "kind": "LM",
+     "mat": "Brushed_Brass",
+     "group": ""
+    },
+    {
+     "name": "FURN_BR3__TV_BR3_console__Walnut_Veneer",
+     "kind": "FURN",
+     "mat": "",
+     "group": "TV_BR3_console"
+    },
+    {
+     "name": "FURN_BR3__TV_BR3_tvbody__TV_Body",
+     "kind": "FURN",
+     "mat": "",
+     "group": "TV_BR3_tvbody"
+    },
+    {
+     "name": "FURN_BR3__TV_BR3_screen__TV_Screen",
+     "kind": "FURN",
+     "mat": "",
+     "group": "TV_BR3_screen"
+    },
+    {
+     "name": "FIX_BR3__Curt_BR3_track__Black_Metal",
+     "kind": "FIX",
+     "mat": "",
+     "group": "Curt_BR3_track"
+    },
+    {
+     "name": "SHEER_BR3__Curt_BR3_sheerL",
+     "kind": "SHEER",
+     "mat": "",
+     "group": "Curt_BR3_sheerL"
+    },
+    {
+     "name": "SHEER_BR3__Curt_BR3_sheerR",
+     "kind": "SHEER",
+     "mat": "",
+     "group": "Curt_BR3_sheerR"
+    },
+    {
+     "name": "FIX_BR3__Curt_BR3_drapeL__Fab_Drape_Taupe",
+     "kind": "FIX",
+     "mat": "",
+     "group": "Curt_BR3_drapeL"
+    },
+    {
+     "name": "FIX_BR3__Curt_BR3_drapeR__Fab_Drape_Taupe",
+     "kind": "FIX",
+     "mat": "",
+     "group": "Curt_BR3_drapeR"
+    },
+    {
+     "name": "FIX_BR3__Curt_BR3E_track__Black_Metal",
+     "kind": "FIX",
+     "mat": "",
+     "group": "Curt_BR3E_track"
+    },
+    {
+     "name": "SHEER_BR3__Curt_BR3E_sheerL",
+     "kind": "SHEER",
+     "mat": "",
+     "group": "Curt_BR3E_sheerL"
+    },
+    {
+     "name": "SHEER_BR3__Curt_BR3E_sheerR",
+     "kind": "SHEER",
+     "mat": "",
+     "group": "Curt_BR3E_sheerR"
+    },
+    {
+     "name": "FIX_BR3__Curt_BR3E_drapeL__Fab_Drape_Taupe",
+     "kind": "FIX",
+     "mat": "",
+     "group": "Curt_BR3E_drapeL"
+    },
+    {
+     "name": "FIX_BR3__Curt_BR3E_drapeR__Fab_Drape_Taupe",
+     "kind": "FIX",
+     "mat": "",
+     "group": "Curt_BR3E_drapeR"
+    },
+    {
+     "name": "DOOR_D_BR3",
+     "kind": "DOOR"
+    }
+   ]
+  }
+ },
+ "exposure": 0.699999988079071,
+ "look": "AgX - Medium High Contrast"
+}

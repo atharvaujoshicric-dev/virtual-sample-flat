@@ -1,0 +1,109 @@
+{
+ "set": "afternoon-empty",
+ "enc": {
+  "k": 512.0,
+  "xmax": 64.0
+ },
+ "lut": "lut.png",
+ "lutN": 33,
+ "chunks": {
+  "ROOM_BAL": {
+   "room": "BAL",
+   "chunk": "ROOM_BAL",
+   "nodes": [
+    {
+     "name": "LM_BAL__Reveal_Paint",
+     "kind": "LM",
+     "mat": "Reveal_Paint",
+     "group": ""
+    },
+    {
+     "name": "LM_BAL__Wall_Cap",
+     "kind": "LM",
+     "mat": "Wall_Cap",
+     "group": ""
+    },
+    {
+     "name": "LM_BAL__Facade_Paint",
+     "kind": "LM",
+     "mat": "Facade_Paint",
+     "group": ""
+    },
+    {
+     "name": "LM_BAL__Balcony_Wall",
+     "kind": "LM",
+     "mat": "Balcony_Wall",
+     "group": ""
+    },
+    {
+     "name": "LM_BAL__Floor_Deck",
+     "kind": "LM",
+     "mat": "Floor_Deck",
+     "group": ""
+    },
+    {
+     "name": "CEIL_BAL",
+     "kind": "CEIL",
+     "mat": "",
+     "group": ""
+    },
+    {
+     "name": "LM_BAL__Alu_Bronze",
+     "kind": "LM",
+     "mat": "Alu_Bronze",
+     "group": ""
+    },
+    {
+     "name": "SASH_BAL__S_LIV_0",
+     "kind": "SASH",
+     "mat": "",
+     "group": "S_LIV_0"
+    },
+    {
+     "name": "SASH_BAL__S_LIV_1",
+     "kind": "SASH",
+     "mat": "",
+     "group": "S_LIV_1"
+    },
+    {
+     "name": "SASH_BAL__S_LIV_2",
+     "kind": "SASH",
+     "mat": "",
+     "group": "S_LIV_2"
+    },
+    {
+     "name": "SASH_BAL__S_LIV_3",
+     "kind": "SASH",
+     "mat": "",
+     "group": "S_LIV_3"
+    },
+    {
+     "name": "SASH_BAL__S_BR3_0",
+     "kind": "SASH",
+     "mat": "",
+     "group": "S_BR3_0"
+    },
+    {
+     "name": "SASH_BAL__S_BR3_1",
+     "kind": "SASH",
+     "mat": "",
+     "group": "S_BR3_1"
+    },
+    {
+     "name": "SASH_BAL__S_BR3_2",
+     "kind": "SASH",
+     "mat": "",
+     "group": "S_BR3_2"
+    },
+    {
+     "name": "SASH_BAL__S_BR3_3",
+     "kind": "SASH",
+     "mat": "",
+     "group": "S_BR3_3"
+    }
+   ]
+  }
+ },
+ "exposure": 1.350000023841858,
+ "look": "AgX - Medium High Contrast"
+}

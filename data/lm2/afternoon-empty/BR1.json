@@ -1,0 +1,143 @@
+{
+ "set": "afternoon-empty",
+ "enc": {
+  "k": 512.0,
+  "xmax": 64.0
+ },
+ "lut": "lut.png",
+ "lutN": 33,
+ "chunks": {
+  "ROOM_BR1": {
+   "room": "BR1",
+   "chunk": "ROOM_BR1",
+   "nodes": [
+    {
+     "name": "LM_BR1__Sill_Marble",
+     "kind": "LM",
+     "mat": "Sill_Marble",
+     "group": ""
+    },
+    {
+     "name": "LM_BR1__Wall_Paint_Bed",
+     "kind": "LM",
+     "mat": "Wall_Paint_Bed",
+     "group": ""
+    },
+    {
+     "name": "LM_BR1__Wall_Cap",
+     "kind": "LM",
+     "mat": "Wall_Cap",
+     "group": ""
+    },
+    {
+     "name": "LM_BR1__Facade_Paint",
+     "kind": "LM",
+     "mat": "Facade_Paint",
+     "group": ""
+    },
+    {
+     "name": "LM_BR1__Reveal_Paint",
+     "kind": "LM",
+     "mat": "Reveal_Paint",
+     "group": ""
+    },
+    {
+     "name": "LM_BR1__Skirting",
+     "kind": "LM",
+     "mat": "Skirting",
+     "group": ""
+    },
+    {
+     "name": "LM_BR1__Floor_Oak",
+     "kind": "LM",
+     "mat": "Floor_Oak",
+     "group": ""
+    },
+    {
+     "name": "CEIL_BR1",
+     "kind": "CEIL",
+     "mat": "",
+     "group": ""
+    },
+    {
+     "name": "LM_BR1__Door_Veneer",
+     "kind": "LM",
+     "mat": "Door_Veneer",
+     "group": ""
+    },
+    {
+     "name": "LM_BR1__Alu_Bronze",
+     "kind": "LM",
+     "mat": "Alu_Bronze",
+     "group": ""
+    },
+    {
+     "name": "LM_BR1__Cabinet_Beige_Matt",
+     "kind": "LM",
+     "mat": "Cabinet_Beige_Matt",
+     "group": ""
+    },
+    {
+     "name": "LM_BR1__Black_Metal",
+     "kind": "LM",
+     "mat": "Black_Metal",
+     "group": ""
+    },
+    {
+     "name": "LM_BR1__Brushed_Brass",
+     "kind": "LM",
+     "mat": "Brushed_Brass",
+     "group": ""
+    },
+    {
+     "name": "LM_BR1__Walnut_Veneer",
+     "kind": "LM",
+     "mat": "Walnut_Veneer",
+     "group": ""
+    },
+    {
+     "name": "LM_BR1__Walnut_Dark",
+     "kind": "LM",
+     "mat": "Walnut_Dark",
+     "group": ""
+    },
+    {
+     "name": "FIX_BR1__Curt_BR1_track__Black_Metal",
+     "kind": "FIX",
+     "mat": "",
+     "group": "Curt_BR1_track"
+    },
+    {
+     "name": "SHEER_BR1__Curt_BR1_sheerL",
+     "kind": "SHEER",
+     "mat": "",
+     "group": "Curt_BR1_sheerL"
+    },
+    {
+     "name": "SHEER_BR1__Curt_BR1_sheerR",
+     "kind": "SHEER",
+     "mat": "",
+     "group": "Curt_BR1_sheerR"
+    },
+    {
+     "name": "FIX_BR1__Curt_BR1_drapeL__Fab_Drape_Taupe",
+     "kind": "FIX",
+     "mat": "",
+     "group": "Curt_BR1_drapeL"
+    },
+    {
+     "name": "FIX_BR1__Curt_BR1_drapeR__Fab_Drape_Taupe",
+     "kind": "FIX",
+     "mat": "",
+     "group": "Curt_BR1_drapeR"
+    },
+    {
+     "name": "DOOR_D_BR1",
+     "kind": "DOOR"
+    }
+   ]
+  }
+ },
+ "exposure": 1.350000023841858,
+ "look": "AgX - Medium High Contrast"
+}
